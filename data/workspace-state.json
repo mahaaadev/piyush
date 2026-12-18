@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "updatedAt": 2,
+  "selectedSymbol": "GOLD.i#",
+  "selectedAccountId": "92800828",
+  "masked": false,
+  "hasSeenMarketsTour": false,
+  "accountCounter": 1,
+  "accounts": [
+    {
+      "id": "92800828",
+      "shortLabel": "Standard",
+      "fullLabel": "Standard",
+      "accountType": "Real",
+      "platform": "MT5 Standard",
+      "accountSubtitle": "Standard, MT5",
+      "currency": "USD",
+      "equityInt": "$200",
+      "equityDec": ".00",
+      "pnlDisplay": "$0.00",
+      "pnlState": "zero",
+      "pnlPositive": true,
+      "unrealizedPnl": "$0.00",
+      "balance": "$100.00",
+      "margin": "$0.00",
+      "freeMargin": "$200.00",
+      "marginLevel": "-",
+      "credit": "$100.00",
+      "leverage": "1000:1"
+    },
+    {
+      "id": "89147415",
+      "shortLabel": "Strategy M...",
+      "fullLabel": "Strategy Manager",
+      "accountType": "Real",
+      "platform": "MT5 Ultra Low Standard",
+      "accountSubtitle": "Ultra Low Standard, MT5",
+      "currency": "USD",
+      "equityInt": "$1,000",
+      "equityDec": ".00",
+      "pnlDisplay": "$0.00",
+      "pnlState": "zero",
+      "pnlPositive": true,
+      "unrealizedPnl": "$0.00",
+      "balance": "$1,000.00",
+      "margin": "$0.00",
+      "freeMargin": "$1,000.00",
+      "marginLevel": "-",
+      "credit": "$0.00",
+      "leverage": "1000:1",
+      "roleBadge": "Strategy Manager"
+    },
+    {
+      "id": "346700538",
+      "shortLabel": "Standard",
+      "fullLabel": "Standard",
+      "accountType": "Demo",
+      "platform": "MT5 Standard",
+      "accountSubtitle": "Standard, MT5",
+      "currency": "USD",
+      "equityInt": "$10,000",
+      "equityDec": ".00",
+      "pnlDisplay": "$0.00",
+      "pnlState": "zero",
+      "pnlPositive": true,
+      "unrealizedPnl": "$0.00",
+      "balance": "$10,000.00",
+      "margin": "$0.00",
+      "freeMargin": "$10,000.00",
+      "marginLevel": "-",
+      "credit": "$0.00",
+      "leverage": "1000:1"
+    },
+    {
+      "id": "346737925",
+      "shortLabel": "Ultra Low ...",
+      "fullLabel": "Ultra Low Standard",
+      "accountType": "Demo",
+      "platform": "MT5 Ultra Low Standard",
+      "accountSubtitle": "Ultra Low Standard, MT5",
+      "currency": "USD",
+      "equityInt": "$10,000",
+      "equityDec": ".00",
+      "pnlDisplay": "$0.00",
+      "pnlState": "zero",
+      "pnlPositive": true,
+      "unrealizedPnl": "$0.00",
+      "balance": "$10,000.00",
+      "margin": "$0.00",
+      "freeMargin": "$10,000.00",
+      "marginLevel": "-",
+      "credit": "$0.00",
+      "leverage": "1000:1"
+    }
+  ],
+  "allPositions": [],
+  "allPendingOrders": [],
+  "closedPositions": [
+    {
+      "id": "closed-1",
+      "symbol": "GOLD.i#",
+      "iconKey": "gold",
+      "direction": "buy",
+      "quantity": "1 Troy Ounce(s)",
+      "openPrice": "3,618.40",
+      "closePrice": "3,624.10",
+      "pnl": "+$5.70",
+      "pnlPositive": true,
+      "closedAt": "16/12/26 18:14"
+    },
+    {
+      "id": "closed-2",
+      "symbol": "EURUSD#",
+      "iconKey": "eurusd",
+      "direction": "sell",
+      "quantity": "0.10 Lots",
+      "openPrice": "1.0715",
+      "closePrice": "1.0669",
+      "pnl": "+$46.00",
+      "pnlPositive": true,
+      "closedAt": "15/12/26 16:42"
+    }
+  ],
+  "priceAlerts": [],
+  "favorites": [],
+  "transactions": [
+    {
+      "id": "tx-1004",
+      "type": "Deposit",
+      "method": "Cryptocurrencies",
+      "amount": "+$100.00",
+      "status": "Completed",
+      "date": "16/12/26 14:20",
+      "accountId": "92800828"
+    },
+    {
+      "id": "tx-1003",
+      "type": "Deposit",
+      "method": "Visa / Mastercard",
+      "amount": "+$1,000.00",
+      "status": "Completed",
+      "date": "14/12/26 09:15",
+      "accountId": "89147415"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-3",
+      "category": "Promotions",
+      "title": "End-of-Year Deposit Bonus",
+      "body": "Claim your 100% Deposit Bonus up to $500 on eligible Standard accounts.",
+      "time": "4h ago",
+      "read": true
+    },
+    {
+      "id": "notif-4",
+      "category": "Promotions",
+      "title": "XM Competitions: $25,000 Weekly Pool",
+      "body": "100 winners each week. Join the weekly competition directly from Competitions.",
+      "time": "Yesterday",
+      "read": true
+    },
+    {
+      "id": "notif-5",
+      "category": "Account",
+      "title": "Deposit of $100.00 Completed",
+      "body": "Funds + $100.00 Credit have been credited to Standard #92800828.",
+      "time": "16/12/26",
+      "read": true
+    }
+  ],
+  "copiedStrategies": [
+    {
+      "id": "copy-seed-1",
+      "strategyId": "goldminer-ai",
+      "allocatedAmount": 500,
+      "stopLossPercent": 15,
+      "copyMode": "Proportional",
+      "status": "Active",
+      "currentPnl": 46.8,
+      "currentPnlPercent": 9.36,
+      "copiedSince": "12 Dec 2026",
+      "accountId": "92800828"
+    },
+    {
+      "id": "copy-seed-2",
+      "strategyId": "steady-harbor",
+      "allocatedAmount": 750,
+      "stopLossPercent": 20,
+      "copyMode": "Proportional",
+      "status": "Active",
+      "currentPnl": 128.45,
+      "currentPnlPercent": 17.13,
+      "copiedSince": "15 Dec 2026",
+      "accountId": "92800828"
+    }
+  ],
+  "joinedCompetitions": [
+    {
+      "competitionId": "top-trader-monthly",
+      "joinedAt": "14 Nov 2026",
+      "rank": 84,
+      "returnPercent": 24.6,
+      "trades": 18,
+      "prizeEstimate": "Top 50 share $50,000"
+    }
+  ],
+  "remindedCompetitionIds": [],
+  "entryPrices": {},
+  "positionScales": {},
+  "positionMargins": {}
+}
